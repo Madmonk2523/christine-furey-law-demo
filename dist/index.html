@@ -4,18 +4,39 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
 <meta name="description" content="A website concept for the Law Office of Christine Furey in Locust Valley, New York.">
 <title>Christine Furey | Law Office · Locust Valley, NY</title><link rel="stylesheet" href="style.css"><script src="reviews.js" defer></script>
-</head>
+<link rel="icon" href="assets/cf.svg"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap mast"><a class="brand" href="#main"><small>LAW OFFICE OF</small><span>Christine Furey</span></a><nav aria-label="Main navigation"><a href="#practice">Practice</a><a href="#reviews">Reviews</a><a class="contact-link" href="#contact">Contact</a></nav></div></header>
+
+<header><div class="wrap mast"><a class="brand" href="#main"><img src="assets/cf.svg" alt=""><span><small>Law Office of</small>Christine Furey</span></a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+<nav id="nav" aria-label="Main navigation"><a href="#practice">Practice Areas</a><a href="#firm">The Firm</a><a href="#reviews">Client Reviews</a><a class="btn" href="#contact">Contact the Office</a></nav></div></header>
 <main id="main">
-<section class="hero" aria-labelledby="hero-title">
-<div class="hero-copy"><p class="eyebrow">LOCUST VALLEY, NEW YORK</p><h1 id="hero-title">Real estate counsel, from contract to closing.</h1><p class="intro">The Law Office of Christine Furey PLLC provides comprehensive legal services for individuals, businesses, developers, and investors involved in real estate transactions.</p><a class="btn gold" href="#contact">Contact the office</a></div>
-<div class="hero-image"><img src="assets/architecture.webp" alt="" width="1000" height="1500" fetchpriority="high"></div>
-</section>
-<section class="wrap practice" id="practice"><div><p class="eyebrow">THE PRACTICE</p><h2>Real estate law</h2><p class="practice-summary">Guidance through complex transactions, with practical solutions to keep the deal moving.</p></div><div class="practice-list"><article><h3>For individuals</h3><p>Buying or selling property? Get guidance on contract terms, negotiations, and what to expect at closing.</p></article><article><h3>For businesses, developers, and investors</h3><p>Work through the legal details of a real estate transaction, from reviewing the agreement to coordinating the closing.</p></article></div></section>
-<section id="reviews" class="reviews"><div class="wrap review-layout"><div class="review-heading"><p class="eyebrow">CLIENT REVIEWS</p><h2>In their own words</h2><p>Selected reviews from Google.</p><p><a class="under" href="https://www.google.com/maps?cid=16160856094275398765" target="_blank" rel="noopener">Read all Google reviews</a></p><a class="under" id="leave-review" href="https://search.google.com/local/writereview?placeid=ChIJtZaxixiFwokRbex9bf7kRuA" target="_blank" rel="noopener">Leave a Google review</a></div><div class="carousel" role="region" aria-roledescription="carousel" aria-label="Client reviews"><div class="review-track" aria-live="polite"></div><noscript>Read the reviews on Google using the link above.</noscript><div class="controls"><button id="prev" type="button" aria-label="Previous review">Previous</button><span id="count" role="status"></span><button id="next" type="button" aria-label="Next review">Next</button></div></div></div></section>
-<section id="contact" class="wrap office"><img src="assets/desk.webp" alt="" width="1120" height="746" loading="lazy"><div><p class="eyebrow">CONTACT</p><h2>Speak with Christine</h2><p>For an initial inquiry, share a brief overview. Please wait to send documents or confidential details until the office confirms how to share them.</p><address>108 Forest Avenue<br>Locust Valley, NY 11560</address><a class="btn dark" href="mailto:christine.furey@fureylawoffice.com">Email the office</a></div></section>
-</main>
-<footer><div class="wrap foot"><p>Law Office of Christine Furey<br><span>Locust Valley, New York</span></p><p>Unofficial website concept for the firm’s review.<br>No inquiries are collected on this site.</p></div></footer>
-</body></html>
+<section class="hero">
+<img src="assets/estate.webp" alt="" fetchpriority="high">
+<div class="wrap"><p class="eyebrow">Locust Valley, New York</p>
+<h1>Real estate law.<br><em>Personal counsel.</em></h1>
+<p class="intro">Christine Furey guides Long Island buyers, sellers, businesses and investors from contract to closing.</p>
+<a class="btn" href="#contact">Speak with Christine</a>
+</div></section>
+<section id="practice" aria-label="Practice areas">
+<div class="wrap services">
+<a href="#matters" data-area="0"><svg viewBox="0 0 56 48" aria-hidden="true"><path d="M3 24L28 4L53 24M9 20V43H47V20M22 43V26H34V43M38 12V6H44V17M4 43H52M25 32H26"/></svg>Home Buyers</a><a href="#matters" data-area="1"><svg viewBox="0 0 56 48" aria-hidden="true"><path d="M35 30A13 13 0 1 0 24 19L5 38V45H13V40H19V35H24L30 29ZM41 10A4 4 0 1 0 41.1 18A4 4 0 1 0 41 10M9 41L26 24"/></svg>Home Sellers</a><a href="#matters" data-area="2"><svg viewBox="0 0 56 48" aria-hidden="true"><path d="M3 44H53M9 44V14L32 4V44M32 18H47V44M15 18H18M23 15H26M15 25H18M23 22H26M15 32H18M23 29H26M38 24H41M38 30H41M38 36H41M18 44V37H24V44"/></svg>Commercial</a><a href="#matters" data-area="3"><svg viewBox="0 0 56 48" aria-hidden="true"><path d="M3 43H53M7 43V32H15V43M24 43V24H32V43M41 43V15H49V43M5 25L19 13L28 17L47 3M36 3H47V12"/></svg>Investors & Developers</a>
+</div>
+<div id="matters" class="wrap split pad"><div><p class="eyebrow">Practice areas</p><h2>How can we help?</h2><p>Choose the transaction that brings you here.</p></div>
+<div class="topics">
+<details open><summary>Buying a home</summary><p>What happens to your deposit if financing falls through? Christine reviews the contract with you, explains contingencies and tracks deadlines with your lender and the seller’s attorney.</p></details>
+<details><summary>Selling a home</summary><p>From the first draft of the contract to the handover of keys, Christine helps you negotiate terms, address title questions and coordinate your closing date.</p></details>
+<details><summary>Commercial real estate</summary><p>When your business buys or sells property, timing can affect day-to-day operations. Christine reviews the agreement with your business plans and deadlines in mind.</p></details>
+<details><summary>Investment and development</summary><p>Christine helps investors and developers negotiate purchase terms, identify issues to investigate before committing and coordinate the steps leading up to closing.</p></details>
+</div></div></section>
+<section id="firm"><img loading="lazy" src="assets/desk.webp" alt=""><div><p class="eyebrow">The firm</p><h2>Christine Furey</h2><p>Based in Locust Valley, the Law Office of Christine Furey PLLC represents individuals, businesses, investors and developers in real estate transactions.</p><p>A closing date can shape everything from a family’s move to a business opening. Christine explains what each agreement means, which dates matter and what still needs to happen before the keys change hands.</p><a class="under" href="#contact">Contact the office</a></div></section>
+<section id="reviews" class="reviews"><div class="wrap review-layout"><div class="review-heading"><p class="eyebrow">CLIENT REVIEWS</p><h2>In their own words</h2><p>Prior results do not guarantee a similar outcome.</p><p><a class="under" href="https://www.google.com/maps?cid=16160856094275398765" target="_blank" rel="noopener">Read all Google reviews</a></p><a class="under" id="leave-review" href="https://search.google.com/local/writereview?placeid=ChIJtZaxixiFwokRbex9bf7kRuA" target="_blank" rel="noopener">Leave a Google review</a></div><div class="carousel" role="region" aria-roledescription="carousel" aria-label="Client reviews"><div class="review-track" aria-live="polite"></div><noscript>Read the reviews on Google using the link above.</noscript><div class="controls"><button id="prev" type="button" aria-label="Previous review">‹</button><span id="count" role="status"></span><button id="next" type="button" aria-label="Next review">›</button></div></div></div></section>
+
+<section id="contact" class="wrap split pad"><div><p class="eyebrow">Contact</p><h2>Speak with Christine</h2>
+<p>In your first email, include the type of transaction and any upcoming deadlines. Please wait for instructions before sharing documents or confidential information.</p></div>
+<div class="info"><address>108 Forest Avenue<br>Locust Valley, NY 11560</address>
+<a class="under" href="https://www.google.com/maps?cid=16160856094275398765" target="_blank" rel="noopener">Get directions</a><br>
+<a class="btn" href="mailto:christine.furey@fureylawoffice.com">Email the office</a>
+<button id="copy">Copy email</button><span role="status" id="email"></span></div></section>
+</main><footer><div class="wrap foot"><a class="brand" href="#main"><img src="assets/cf.svg" alt=""><span><small>Law Office of</small>Christine Furey</span></a><p>Attorney Advertising · Unofficial website concept for the firm’s review.<br>No inquiries are collected on this site. Contact alone does not establish an attorney-client relationship.</p></div></footer></body></html>

@@ -4,3 +4,23 @@ let index=0;
 for(const {n,q} of reviews){const e=document.createElement('article'),b=document.createElement('blockquote'),c=document.createElement('cite');e.className='review';b.textContent=q;c.textContent=n+' · Google review';e.append(b,c);track.append(e);}
 function show(i){index=(i+reviews.length)%reviews.length;[...track.children].forEach((e,k)=>e.hidden=k!==index);count.textContent=(index+1)+' of '+reviews.length;}
 prev.onclick=()=>show(index-1);next.onclick=()=>show(index+1);document.querySelector('.carousel').addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(index+(e.key==='ArrowLeft'?-1:1));}});show(0);
+
+const menu=document.querySelector('#menu'),nav=document.querySelector('nav');
+function toggle(open){
+ menu.setAttribute('aria-expanded',open);
+ menu.textContent=open?'Close':'Menu';
+ nav.classList.toggle('open',open);
+}
+menu.onclick=()=>toggle(!nav.classList.contains('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
+const topics=[...document.querySelectorAll('details')];
+document.querySelectorAll('[data-area]').forEach((a,i)=>a.onclick=()=>{
+ topics.forEach((d,k)=>d.open=k===i);
+ topics[i].firstElementChild.focus({preventScroll:true});
+});
+document.querySelector('#copy').onclick=async function(){
+ const email=document.querySelector('a[href^="mailto:"]').href.slice(7);
+ try{await navigator.clipboard.writeText(email);this.textContent='Copied';setTimeout(()=>this.textContent='Copy email',2200)}
+ catch{document.querySelector('#email').textContent=email}
+};
